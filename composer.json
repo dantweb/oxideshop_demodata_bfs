@@ -1,0 +1,9 @@
+{
+    "name": "dantweb/oxideshop_demodata_bfs",
+    "description": "New demo-data pictures for OXID eShop (generated with FLUX) and a script that puts them into a running shop",
+    "type": "library",
+    "license": "GPL-3.0-only",
+    "bin": [
+        "bin/oe-demodata-bfs-replace-images"
+    ]
+}
